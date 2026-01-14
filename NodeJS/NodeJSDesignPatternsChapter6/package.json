@@ -1,0 +1,17 @@
+{
+  "name": "nodejsdesignpatternschapter6",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "chance": "^1.1.13",
+    "mkdirp": "^3.0.1",
+    "mkdirp-promise": "^5.0.1"
+  }
+}
